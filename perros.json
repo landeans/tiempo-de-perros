@@ -1,0 +1,6 @@
+[
+ {"id":"thor","nombre":"Thor","carpeta":"iconos"},
+ {"id":"coco","nombre":"Coco","carpeta":"iconos/coco"},
+ {"id":"duque","nombre":"Duque","carpeta":"iconos/duque"},
+ {"id":"sookie-y-flipy","nombre":"Sookie y Flipy","carpeta":"iconos/sookie-y-flipy"}
+]

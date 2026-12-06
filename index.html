@@ -67,8 +67,8 @@ main{max-width:480px;margin:0 auto;padding:14px 16px 40px}
 .btnavisos{width:100%;border:0;border-radius:14px;padding:12px;font:inherit;font-weight:700;background:#fff;color:#14283f;margin-top:8px}
 .enlace{background:none;border:0;color:#fff;font:inherit;text-decoration:underline;margin-top:8px;padding:6px;width:100%;opacity:.9}
 .d{cursor:pointer}.ch{font-size:1.5rem;opacity:.8;margin-left:2px}
-#dia{position:fixed;inset:0;z-index:40;background:rgba(10,20,35,.55);display:flex;align-items:flex-end;justify-content:center}
-#dia[hidden]{display:none}
+#dia,#perros{position:fixed;inset:0;z-index:40;background:rgba(10,20,35,.55);display:flex;align-items:flex-end;justify-content:center}
+#dia[hidden],#perros[hidden]{display:none}
 .hoja{width:100%;max-width:480px;max-height:90vh;overflow:auto;background:linear-gradient(170deg,var(--a),var(--b));border-radius:24px 24px 0 0;padding:14px 16px calc(16px + env(safe-area-inset-bottom));color:#fff}
 .cabd{display:flex;align-items:center;gap:8px;margin-bottom:10px}
 .cabd b{flex:1;text-align:center;text-transform:capitalize}
@@ -79,6 +79,10 @@ main{max-width:480px;margin:0 auto;padding:14px 16px 40px}
 .dhero strong{display:block;font-size:1.7rem}.dhero span{font-size:.95rem;line-height:1.3;opacity:.95}
 .fila{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.2)}
 .fila b{text-align:right}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0}
+.pcard{background:rgba(255,255,255,.22);border-radius:18px;padding:10px;text-align:center;cursor:pointer}
+.pcard img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;background:#fff}
+.pcard b{display:block;margin-top:6px}
 </style>
 </head>
 <body>
@@ -86,6 +90,7 @@ main{max-width:480px;margin:0 auto;padding:14px 16px 40px}
  <div class="barra">
   <input id="q" type="search" placeholder="Buscar un sitio…" autocomplete="off">
   <button id="gps" aria-label="Usar mi ubicación">📍</button>
+  <button id="bPerro" aria-label="Elegir perro">🐕</button>
  </div>
  <ul class="res" id="res" hidden></ul>
  <div id="app"><p class="aviso">Cargando el tiempo…</p></div>
@@ -101,6 +106,11 @@ main{max-width:480px;margin:0 auto;padding:14px 16px 40px}
   <p class="aviso" id="estadoAvisos"></p>
  </div>
 </main>
+<div id="perros" hidden><div class="hoja">
+  <p class="titulo" style="font-size:1.15rem;text-align:center">¿Qué perro quieres ver?</p>
+  <div id="pLista" class="pgrid"></div>
+  <button id="pCerrar" class="btnavisos">Cerrar</button>
+ </div></div>
 <div id="dia" hidden><div class="hoja">
   <div class="cabd"><button id="dPrev" aria-label="Día anterior">◀</button><b id="dTit"></b><button id="dNext" aria-label="Día siguiente">▶</button></div>
   <div id="dCuerpo"></div>
@@ -114,7 +124,8 @@ main{max-width:480px;margin:0 auto;padding:14px 16px 40px}
 <script>
 const $=s=>document.querySelector(s);
 const IC={sol:'01-despejado',parc:'02-parcialmente-nublado',nub:'03-nublado',lluvia:'04-lluvia',tormenta:'05-tormenta',nieve:'06-nieve',viento:'07-viento',niebla:'08-niebla',calor:'09-calor',noche:'10-noche-despejada',nochenub:'11-noche-nublada',granizo:'12-granizo'};
-const img=k=>`iconos/${IC[k]}.png`;
+let CARPETA='iconos';
+const img=k=>`${CARPETA}/${IC[k]}.png`;
 const POR_DEFECTO={nombre:'Campo de Criptana',lat:39.4034,lon:-3.1245};
 let lugar=JSON.parse(localStorage.getItem('lugar')||'null')||POR_DEFECTO;
 
@@ -349,8 +360,27 @@ $('#bBaja').onclick=desactivarAvisos;
 $('#bPrueba').onclick=()=>activarAvisos(false,true);
 ['#pLluvia','#pManana','#pNoche','#hManana','#hNoche'].forEach(i=>$(i).addEventListener('change',()=>{if(localStorage.getItem('avisosOn')==='1')activarAvisos(true);}));
 pintarAvisos();
+
+let PERROS=[];
+async function cargarPerros(){
+ try{PERROS=await(await fetch('perros.json',{cache:'no-cache'})).json();localStorage.setItem('perrosLista',JSON.stringify(PERROS));}
+ catch(e){PERROS=JSON.parse(localStorage.getItem('perrosLista')||'[]');}
+ const p=PERROS.find(x=>x.id===localStorage.getItem('perro'));
+ if(p)CARPETA=p.carpeta;else if(PERROS.length)abrirPerros();
+}
+function abrirPerros(){
+ $('#pLista').innerHTML=PERROS.map(p=>`<div class="pcard" data-id="${p.id}"><img src="${p.carpeta}/01-despejado.png" alt=""><b>${p.nombre}</b></div>`).join('');
+ $('#perros').hidden=false;
+}
+$('#pLista').addEventListener('click',e=>{
+ const c=e.target.closest('.pcard');if(!c)return;
+ const p=PERROS.find(x=>x.id===c.dataset.id);if(!p)return;
+ CARPETA=p.carpeta;localStorage.setItem('perro',p.id);$('#perros').hidden=true;if(D)pintar(D,false);
+});
+$('#bPerro').onclick=abrirPerros;
+$('#pCerrar').onclick=()=>{$('#perros').hidden=true;};
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
-cargarFrases().then(cargar);
+Promise.all([cargarFrases(),cargarPerros()]).then(cargar);
 setInterval(cargar,15*60*1000);
 </script>
 </body>
