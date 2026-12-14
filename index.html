@@ -156,8 +156,8 @@ async function cargarFrases(){
 function fraseDelDia(k){
  if(!FR)return '';
  const d=Math.floor(Date.now()/864e5);
- if(d%2===0){const f=FR.frases[k]||FR.frases.nub;return f[d%f.length];}
- return FR.refranes[d%FR.refranes.length];
+ const f=FR.frases[k]||FR.frases.nub;
+ return f[d%f.length];
 }
 async function cargar(){
  const u=`https://api.open-meteo.com/v1/forecast?latitude=${lugar.lat}&longitude=${lugar.lon}`+

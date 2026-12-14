@@ -2,104 +2,148 @@
  "frases": {
   "sol": [
    "Día de sol y gafas: ¡hoy el paseo es obligatorio!",
-   "¡Hoy no te escaqueas!"
+   "¡Hoy no te escaqueas!",
+   "Cero nubes, cien por cien visibilidad para vigilar a las palomas desde la ventana.",
+   "Este sol pide a gritos una siesta estratégica en el único rayo que entra en el salón.",
+   "Sol y cielo limpio: a tumbarse panza arriba a recargar baterías solares.",
+   "Hoy no hay excusas climáticas: toca ruta larga y olfateo profundo de cada farola.",
+   "Con este solazo, si volvemos a casa en menos de cuarenta minutos, pongo una reclamación.",
+   "Hoy no hay excusa que valga: el sol ha salido y yo también quiero salir.",
+   "He probado a tumbarme en el rayo de sol del suelo, pero se ha movido. Muy sospechoso.",
+   "Paseo largo, sin prisas y con parada en cada árbol: el sol invita y yo acepto."
   ],
   "parc": [
    "Nubes y claros: ¡blanco y negro, como mis colores!",
-   "Un poco de sol, un poco de nube… ¡paseo de ida y vuelta!"
+   "Un poco de sol, un poco de nube… ¡paseo de ida y vuelta!",
+   "Un poco de sol, un poco de sombra: así no tengo que decidir dónde tumbarme.",
+   "El sol juega al escondite detrás de las nubes, pero mi pelota sigue siendo la prioridad.",
+   "Nubes de algodón flotando arriba; ojalá tuvieran el mismo relleno que mi peluche favorito.",
+   "Día indeciso en el cielo, aunque yo tengo clarísimo que ya es hora de mi premio.",
+   "Clima aprobado para ir al parque: ni sol que achicharre ni nube que empape.",
+   "Las nubes nos dan sombra a ratos, así que podemos alargar el paseo hasta el descampado.",
+   "Si el cielo no se decide, decido yo: paseo ahora, que luego igual se nubla.",
+   "Una nube me ha tapado el sol y he ladrado por si acaso. Se ha ido, misión cumplida."
   ],
   "nub": [
    "Cielo gris, pero… ¡tengo que hacer pis!",
-   "Día de manta y sofá, pero cuando volvamos, ¡que tengo ganas de juerga!"
+   "Día de manta y sofá, pero cuando volvamos, ¡que tengo ganas de juerga!",
+   "Cielo gris y cara larga: la misma que pongo cuando guardas la bolsa de las chuches.",
+   "Con esta luz gris parece que son las seis de la tarde desde las nueve de la mañana.",
+   "Se ha cerrado el cielo, así que yo me cierro en banda a salir de debajo de la manta.",
+   "Ambiente ideal para mirar por la ventana con cara de filósofo incomprendido.",
+   "Salimos a hacer lo justo y volvemos antes de que ese cielo gris decida descargarse encima.",
+   "Hoy toca paseo en modo expreso: oler lo imprescindible y vuelta rápida al sofá.",
+   "Con este cielo no hay excusa para quedarse en casa: no llueve y mis patas lo saben.",
+   "Nubes por todas partes y yo sin saber cuál de ellas se ha llevado mi pelota."
   ],
   "lluvia": [
    "Llueve, no me gusta, pero menos te va a gustar lo que va a pasar si no me sacas.",
-   "Hoy toca paraguas y toalla para las patas."
+   "Hoy toca paraguas y toalla para las patas.",
+   "Cae agua del cielo gratis y encima me obligas a bañarme después; no le veo la lógica.",
+   "La calle se está llenando de charcos y mis patas ya calculan la trayectoria del barro.",
+   "Día oficial de mirar el cristal con cara de drama mientras suena música triste de fondo.",
+   "Si el agua de los charcos sabe igual que la del cuenco, ¿por qué me dices que no beba?",
+   "Me niego a salir sin chubasquero; y si me lo pones, también me niego a moverme.",
+   "Hagamos un trato: bajo, hago pis en tiempo récord y subimos a secarnos con la toalla.",
+   "Paseo corto y con prisas: salgo, huelo lo importante y me pongo a cubierto.",
+   "Me he mojado una pata y ahora las otras tres están en huelga."
   ],
   "tormenta": [
    "Tormenta a la vista: ¡yo me quedo debajo de la manta!",
-   "Truenos en La Mancha. Tengo miedo, pero también tengo pis."
+   "Truenos en La Mancha. Tengo miedo, pero también tengo pis.",
+   "El cielo está gruñendo muy fuerte y esta vez no he sido yo pidiendo comida.",
+   "Propongo declarar el hueco debajo de la cama como zona de máxima seguridad nacional.",
+   "Cada relámpago ilumina el pasillo como si alguien me estuviera haciendo fotos sin permiso.",
+   "No es miedo, es precaución táctica ante un enemigo invisible que hace demasiado ruido.",
+   "¿Salir ahora con esos truenos? Mejor ve tú y me cuentas luego qué tal estaba la calle.",
+   "El paseo queda oficialmente aplazado hasta que el cielo deje de lanzar petardos.",
+   "Semáforo en rojo para pasear: yo me quedo vigilando que el techo no se caiga.",
+   "Si truena, me pego a tu pierna; y si truena otra vez, me pego más."
   ],
   "nieve": [
    "¡Nieve! Bufanda puesta y a pisar fuerte.",
-   "Frío manchego del bueno: abrígate tú también."
+   "Frío manchego del bueno: abrígate tú también.",
+   "Alguien ha destripado un cojín gigante allá arriba y lo está tirando todo a la calle.",
+   "Mis patas se hunden, está helado y aun así no puedo dejar de meter el hocico.",
+   "El mundo entero se ha vuelto blanco, pero mis huellas siguen marcando quién manda aquí.",
+   "He intentado cazar tres copos al vuelo y los tres han desaparecido en mi lengua; brujería pura.",
+   "¡Abre la puerta ya! Tengo que comprobar si toda la calle está igual de blanca y de fría.",
+   "En este paseo no camino: voy dando saltos como un canguro para no congelarme las patas.",
+   "Paseo corto sobre la nieve: salgo, hago mis cosas, pillo un copo y para casa.",
+   "Me he comido un poco de nieve y ahora tengo la lengua helada y la conciencia tranquila."
   ],
   "viento": [
    "Hoy hasta los gigantes de Don Quijote se llevan un susto.",
-   "Viento de los que despeinan, sujeta bien la correa, ¡que salgo volando!"
+   "Viento de los que despeinan, sujeta bien la correa, ¡que salgo volando!",
+   "Hay alguien invisible fuera sacudiendo los árboles y no pienso dejar de ladrarle hasta que pare.",
+   "Con estas rachas, mis orejas acaban de entrar en modo aerodinámico.",
+   "El aire viene cargado de mil olores nuevos que no sé ni de qué barrio llegan.",
+   "Si abro la boca contra el viento, se me inflan los mofletes como si fuera un globo.",
+   "Con el viento de cola llegamos solos hasta la esquina; la vuelta ya es otra historia.",
+   "Con este viento me despeinan hasta los pensamientos.",
+   "Hoy se sale, pero sin entretenerse: paseo ágil, olfateo selectivo y a casa.",
+   "El viento me ha traído un olor que no conozco y ahora tengo que averiguar de dónde viene."
   ],
   "niebla": [
    "Hoy paseamos al tacto. ¡Vaya nieblazo!",
-   "No se ve ni el molino, pero el olfato manda."
+   "No se ve ni el molino, pero el olfato manda.",
+   "Han borrado el parque y han dejado solo el banco de la entrada; qué presupuesto más pobre.",
+   "No veo ni a tres metros, así que mi nariz acaba de asumir el mando total de la operación.",
+   "Parece que estamos dentro de una nube gigante y además huele a tierra mojada.",
+   "Si aparece otro perro de entre la bruma sin avisar, no respondo de mis ladridos.",
+   "En este paseo voy pegado a tus talones, no vaya a ser que te pierdas entre tanta nube baja.",
+   "Hoy el paseo es una misión de exploración a ciegas guiada exclusivamente por el olfato.",
+   "Paseo corto y con cuidado: lo que no se ve, se huele, pero mejor no tropezar.",
+   "He ladrado a un fantasma y era un poste. Sigo investigando si fue falsa alarma o un poste muy sospechoso."
   ],
   "calor": [
    "Calor de los que ablandan el asfalto: paseo a primera o última hora.",
-   "Lengua fuera y sombra: hoy se pasea cuando baje el sol."
+   "Lengua fuera y sombra: hoy se pasea cuando baje el sol.",
+   "Me he derretido en las baldosas del pasillo y ahora formo parte de la decoración.",
+   "Tengo la lengua tan fuera que dentro de poco voy a necesitar una correa solo para ella.",
+   "El ventilador es mi nuevo mejor amigo; lo siento, humano, pero hoy te ha quitado el puesto.",
+   "Con este bochorno, mover la cola ya cuenta como entrenamiento cardiovascular intenso.",
+   "Si pisamos el asfalto a esta hora se me fríen las patas; esperamos a que caiga el sol.",
+   "Paseo nocturno o nada: a pleno sol solo salgo si me llevas en brazos.",
+   "Semáforo naranja para el paseo: corto, a la sombra y con agua fresca para mí, que me la he ganado.",
+   "He intentado esconderme en la nevera con la excusa de ayudarte a buscar algo."
   ],
   "noche": [
    "Noche despejada: último paseo con estrellas.",
-   "¡Mira cuántas estrellas!"
+   "¡Mira cuántas estrellas!",
+   "Han encendido todas las luces pequeñas del techo y la luna parece una pelota de tenis gigante.",
+   "Silencio total en el vecindario: momento perfecto para vigilar sombras sospechosas desde el balcón.",
+   "Con la luna a la vista me entran ganas de aullar por tradición familiar, aunque luego me dé vergüenza.",
+   "Con la noche despejada me ha vuelto toda la energía que me robó la tarde.",
+   "El último paseo del día con este cielo estrellado es el mejor momento para patrullar el barrio.",
+   "Noche tranquila y despejada: se oyen hasta los pasos de los gatos a dos calles de distancia.",
+   "Noche despejada y calle tranquila: hoy el paseo se alarga, que no hay quien me meta en casa.",
+   "He contado las estrellas y me salen tres, pero dicen que hay más. Que se lo hagan mirar."
   ],
   "nochenub": [
    "Noche de nubes: ¡a sobar!",
-   "No se ven ni la luna ni las estrellas, ¡hora de descansar patas!"
+   "No se ven ni la luna ni las estrellas, ¡hora de descansar patas!",
+   "Está tan oscuro ahí fuera que ni con visión nocturna distingo un seto de un contenedor.",
+   "Noche cerrada y sin luna: el escenario ideal para hacerme un ovillo y roncar hasta mañana.",
+   "Si no se ve ni una estrella, yo tampoco veo motivo alguno para levantarme de mi cama.",
+   "Todo está demasiado quieto y oscuro; voy a dar un ladrido preventivo por si acaso.",
+   "Lleva linterna en el paseo de esta noche, que yo voy a seguir rastros invisibles.",
+   "Bajamos rápido y volvemos pronto, que esta noche no hay ni luna que nos alumbre.",
+   "Paseo nocturno exprés: salgo, olfateo lo justo y vuelvo antes de que me asuste hasta mi propia cola.",
+   "Sin luna y sin estrellas, he decidido que mi cama es el lugar más seguro de la galaxia."
   ],
   "granizo": [
    "Granizo: hoy el paseo te lo das tú.",
-   "Bolitas de hielo desde el cielo. ¡Madre mía, qué miedo!"
+   "Bolitas de hielo desde el cielo. ¡Madre mía, qué miedo!",
+   "El cielo está tirando piedras blancas y yo ni siquiera le he ladrado hoy.",
+   "Suena como si alguien estuviera echando pienso a toda velocidad contra los cristales.",
+   "He intentado morder una de esas bolitas blancas del suelo y estaba más dura que mi hueso de jamón.",
+   "Menudo escándalo en el tejado; parece que están pasando mil gatos corriendo a la vez.",
+   "¿Salir a que me caigan pelotas de hielo en el lomo? Ni aunque me prometas doble ración de cena.",
+   "Esperamos en el portal a que pase esta lluvia de piedras, que yo tengo la cabeza muy sensible.",
+   "Hoy el paseo se hace por el pasillo, de ida y vuelta y con mucha dignidad.",
+   "Dicen que son bolitas de hielo, pero yo sé que son pelotas que no me dejan coger."
   ]
  },
- "refranes": [
-  "Año de nieves, año de bienes.",
-  "Al mal tiempo, buena cara.",
-  "Agua de San Juan quita vino y no da pan.",
-  "Alba rubia, viento o lluvia.",
-  "Aunque raras, muy violentas son por julio las tormentas.",
-  "Abril puede traer rocío, y otras veces helada y frío.",
-  "A nadie debe extrañar que en marzo empiece a tronar.",
-  "A sereno otoño, invierno ventoso.",
-  "Cielo rojo al amanecer es que el mar se ha de mover.",
-  "Cuando marzo mayea, mayo marcea.",
-  "Cuando el grajo vuela bajo, hace un frío del carajo.",
-  "Cuando el sol se pone rojo, es que tiene lluvia en el ojo.",
-  "Cuando llueve por febrero todo el año a tempero.",
-  "Cerco de luna y estrellas dentro, o lluvia o viento.",
-  "Cuando el sapo canta fuerte, lluvia promete.",
-  "Cuando no llueve en febrero no hay buen prado ni buen centeno.",
-  "Cielo rojiento, o lluvia o viento.",
-  "Cuando el sol mucho calienta, barrunta tormenta.",
-  "De los santos hasta adviento, mucha lluvia y poco viento.",
-  "Diciembre nevado para el trigo buen año.",
-  "Durante la veintena de Adviento, vienen a tiempo lluvia, nieve y viento.",
-  "En febrero busca la sombra el perro.",
-  "En abril, aguas mil.",
-  "En agosto, si llueve, frío en el rostro.",
-  "En septiembre, a fin de mes, el calor vuelve otra vez.",
-  "En julio normal, seco todo manantial.",
-  "El sol de marzo, da con el mazo.",
-  "El frío puede entrar de repente, entre Navidad y los Inocentes.",
-  "En diciembre, hielos y nieves, lebrillos de matanza y roscos de aguardiente.",
-  "En octubre agua del diez al veinte, para todos conveniente.",
-  "El mes de enero es la llave del granero; lluvia de febrero cada gota vale un dinero; en marzo cada gota quita un cuarto; en mayo más que en todo el año.",
-  "El sol que madruga es señal de lluvia.",
-  "En diciembre, se hielan las cañas y se asan las castañas.",
-  "El invierno, a veintidós de diciembre, entra con lluvias y nieves.",
-  "Febrerillo loco, marzo ventoso, abril lluvioso, hacen a mayo florido y hermoso.",
-  "Golondrina que con el ala roza la tierra, lluvia recela.",
-  "Golondrinas anticipadas, primavera muy templada.",
-  "Hasta el cuarenta de mayo no te quites el sayo.",
-  "Heladas de enero, nieves de febrero, neblinas de marzo, lluvias de abril y aires de mayo sacan florido al año.",
-  "Invierno solanero, verano barrendero.",
-  "Invierno seco y verano mojado, para el que labra malhadado.",
-  "Invierno que mucho hiela, cosecha de fruto espera.",
-  "Junio al principio lluvioso, anuncia verano caluroso.",
-  "Cielo empedrado, suelo mojado.",
-  "Agua de mayo, pan para todo el año.",
-  "Febrero loco y marzo otro poco.",
-  "Septiembre, o se lleva los puentes o se seca las fuentes.",
-  "Mayo hortelano, mucha paja y poco grano.",
-  "Después de la tormenta viene la calma.",
-  "Nunca llueve a gusto de todos.",
-  "Quien siembra vientos, recoge tempestades."
- ]
+ "refranes": []
 }
